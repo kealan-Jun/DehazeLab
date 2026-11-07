@@ -1,0 +1,31 @@
+:root {
+  --app-bg: #f3f4f4;
+  --surface: #ffffff;
+  --surface-subtle: #f7f8f8;
+  --canvas-bg: #252525;
+  --canvas-text: #f2f3f3;
+  --text: #1d2428;
+  --text-secondary: #526065;
+  --text-muted: #657175;
+  --border: #dde2e4;
+  --primary: #147d73;
+  --primary-hover: #10695f;
+  --navigation-active-text: #126f66;
+  --navigation-active-bg: #edf4f2;
+  --focus: #0a6eab;
+  --error: #a4342b;
+  --warning: #81571b;
+  --success: #206349;
+  --radius: 8px;
+  --sidebar-width: 216px;
+  --panel-width: 320px;
+  --toolbar-height: 60px;
+  font-family:
+    Inter, "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui,
+    sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--app-bg);
+  font-synthesis: none;
+}

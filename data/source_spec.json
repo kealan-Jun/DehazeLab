@@ -1,0 +1,45 @@
+{
+  "subsets": [
+    {
+      "source_subset": "ITS",
+      "source_version": "HF desonglll pinned f329cf64774220d4ff0f2b6f2aaa0b46ce6d7d16; independently corroborated DehazeFormer author training data",
+      "hazy_dir": "/srv/sentinel-data/LocalWorkspaces/DehazeLab/cache/hf_reside_indoor/reside-indoor/train/hazy",
+      "clear_dir": "/srv/sentinel-data/LocalWorkspaces/DehazeLab/cache/hf_reside_indoor/reside-indoor/train/gt",
+      "filename_rule": "reside_parameters",
+      "source_archive": "/mnt/realityloop-backup-data/LocalSSDOffload/x1/DehazeLab/raw/hf-reside-indoor-combined.zip",
+      "source_archive_sha256": "64421b78fea75465ddac3ce1014899f07761a8667de730558a8c8c4a402f6990",
+      "hazy_archive_prefix": "reside-indoor/train/hazy",
+      "clear_archive_prefix": "reside-indoor/train/gt"
+    },
+    {
+      "source_subset": "SOTS-Indoor",
+      "source_version": "DehazeFormer author RESIDE-IN test 2022-04-07;620x460matchedpairlayout",
+      "hazy_dir": "/srv/sentinel-data/LocalWorkspaces/DehazeLab/cache/dehazeformer_reside_in_test/test/hazy",
+      "clear_dir": "/srv/sentinel-data/LocalWorkspaces/DehazeLab/cache/dehazeformer_reside_in_test/test/GT",
+      "filename_rule": "exact",
+      "source_archive": "/mnt/realityloop-backup-data/LocalSSDOffload/x1/DehazeLab/raw/dehazeformer-reside-in-test.zip",
+      "source_archive_sha256": "721803983f8a96f269f86c92640938edc992a9ef3cf9f9dd7f04ad775a3c8212",
+      "hazy_archive_prefix": "test/hazy",
+      "clear_archive_prefix": "test/GT"
+    }
+  ],
+  "provenance": {
+    "status": "vetted_mirror_verified",
+    "complete_its_verified": true,
+    "complete_sots_indoor_verified": true,
+    "official_hash_equivalence_verified": false,
+    "source_record": "reports/data_sources.json",
+    "author_mirror_crosscheck": "reports/data_author_mirror_crosscheck.json",
+    "full_archive_receipt": "/mnt/realityloop-backup-data/LocalSSDOffload/x1/DehazeLab/raw/hf-reside-indoor-combined.zip.receipt.json",
+    "ITS_hf_repo": "https://huggingface.co/datasets/desonglll/reside-indoor",
+    "ITS_hf_revision": "f329cf64774220d4ff0f2b6f2aaa0b46ce6d7d16",
+    "ITS_identity_evidence": "All13,990hazyCRC32+bytes and1,399uniqueGTCRC32+bytes match independent research-author DehazeFormer centraldirectory; every mirror split SHA-256 verified against published LFS and combined ZIPallCRCpassed. CRC32 is noncryptographic and no officialpackagehash equivalence is claimed.",
+    "SOTS_author_repo": "https://github.com/IDKiro/DehazeFormer",
+    "SOTS_author_folder": "https://drive.google.com/drive/folders/1ggEslNXkWT1GukuQZn0B-cKsBBOz5cfc",
+    "SOTS_archive_sha256": "721803983f8a96f269f86c92640938edc992a9ef3cf9f9dd7f04ad775a3c8212",
+    "SOTS_upstream_processing": "Author already supplies matched620x460 pairs; README says rearrangement but doesnotdocumentcrop. No extraresize/crop applied by project.",
+    "terms": "Public research benchmark mirror; no independent dataset license text found. Code MIT license isnotused asdata license.",
+    "grouping_limit": "No verified room or sequence map; pixel-original grouping only.",
+    "download_interruptions": "z01 original process returned143 without known sender; resume encountered earlyEOF and correctlyfailedclosed. Final public Range tail segments had exactContent-Range and matchingETag; joinedcompletefile matched publishedSHA256."
+  }
+}

@@ -1,0 +1,17 @@
+flowchart LR
+    I[I RGB] --> C1[conv1 1×1 ReLU 3]
+    C1 --> C2[conv2 3×3 ReLU 3]
+    C1 --> X12[concat conv1 conv2]
+    C2 --> X12
+    X12 --> C3[conv3 5×5 ReLU 3]
+    C2 --> X23[concat conv2 conv3]
+    C3 --> X23
+    X23 --> C4[conv4 7×7 ReLU 3]
+    C1 --> X1234[concat conv1 conv2 conv3 conv4]
+    C2 --> X1234
+    C3 --> X1234
+    C4 --> X1234
+    X1234 --> K[conv5 3×3 ReLU K 3]
+    K --> R[K I - K + 1]
+    I --> R
+    R --> J[final ReLU raw output]

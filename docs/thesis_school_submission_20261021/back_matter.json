@@ -1,0 +1,10 @@
+[
+ ["附录A  实验资料", [
+ "正式实验包含七个架构、三个种子及每次80轮训练。图表数据对应冻结身份dehazelab-training-budget-20261012-v1-final-v1。项目内的docs/experiments/freeze.json记录精确权重与协议，data/manifests/manifest.jsonl记录数据配对及划分。",
+ "最终评价资料位于reports/evaluation目录下的同名冻结身份子目录，包含逐图指标、种子统计和协议。固定设备成本记录保存在该目录下以benchmark开头的JSON文件中。论文图形由这些已保存记录生成，新增排版不改变原始指标或案例选择规则。"
+ ]],
+ ["附录B  系统资料", [
+ "项目提供用户手册、部署手册、开发说明、接口文档及学习说明，分别保存在docs目录中的user_manual.md、deployment.md、development.md、api.md和learning_guide.md。reports/verification目录保留模型与系统验证记录。",
+ "复现时应先检查数据清单、架构配置和权重身份，再按冻结协议执行。网页输出使用八位PNG，正式质量评价使用浮点恢复图；两类结果的保存形式不同，复核时应使用对应口径。"
+ ]]
+]

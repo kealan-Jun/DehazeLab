@@ -1,0 +1,33 @@
+{
+  "manifest": "data/manifests/manifest.jsonl",
+  "split": "test",
+  "registry": "reports/model_registry.json",
+  "freeze_record": "docs/experiments/freeze.json",
+  "output_root": "reports/evaluation",
+  "device": "cuda",
+  "rgb": true,
+  "clip_output": [
+    0,
+    1
+  ],
+  "psnr_aggregation": "mean_per_image",
+  "ssim": {
+    "win_size": 11,
+    "gaussian_weights": true,
+    "sigma": 1.5,
+    "use_sample_covariance": false,
+    "data_range": 1.0,
+    "channel_axis": -1
+  },
+  "benchmark": {
+    "shape": [
+      1,
+      3,
+      512,
+      512
+    ],
+    "warmup": 20,
+    "repeats": 100,
+    "precision": "float32"
+  }
+}

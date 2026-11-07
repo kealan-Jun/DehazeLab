@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "protocol_id": "dehazelab-final-figures-v1",
+  "required_architectures": ["aod_original", "b0", "full", "without_m", "without_c", "without_s", "dilation111"],
+  "required_seeds": [42, 123, 2026],
+  "required_trained_runs": 21,
+  "required_evaluation_identities": 22,
+  "required_images_per_identity": 500,
+  "required_original_groups": 50,
+  "hazy_variants_per_original": 10,
+  "uncertainty": "mean plus/minus sample standard deviation across three independent training seeds, ddof=1; descriptive spread, not confidence intervals or significance",
+  "curves": "only recorded completed epochs; three seed lines and mean plus/minus sample std at exactly common recorded epochs; no smoothing, interpolation or fabricated validation points",
+  "quality": "per-run complete500 image means first; show all three seed points and their mean plus/minus sample std; DCP evaluated once with no seed error bar",
+  "cost": "seed42; separate neural GPU timing from classical DCP CPU timing; observed100 repeat points with mean plus/minus timing sample std; MAC and allocated CUDA memory are not total device usage",
+  "qualitative_selection": {
+    "comparison": ["full", "b0"],
+    "metric": "psnr",
+    "unit": "dB",
+    "selection_score": "arithmetic mean of paired Full-minus-B0 per-image PSNR differences across seeds42,123,2026",
+    "ordinary": "lower median: sort by (selection_score,sample_id) ascending and take index249 of500",
+    "best": "largest selection_score, ties by sample_id ascending",
+    "worst": "smallest selection_score, ties by sample_id ascending",
+    "negative_scores": "retain selections even if all gains are negative; best means largest delta, not absolute quality or guaranteed improvement",
+    "duplicates": "retain and disclose duplicates when deterministic rules select the same image; never silently replace a selection",
+    "display_seed": 42,
+    "display_identity": "seed42 per-architecture frozen best checkpoint; not a mean-model prediction or ensemble",
+    "display_methods": ["aod_original", "b0", "full", "without_m", "without_c", "without_s", "dilation111", "dcp_guided"],
+    "original_group": "decoded RGB clear-image identity, not verified room or scene identity",
+    "interpretation": "outcome-selected qualitative cases for inspection, not a representative sample or independent evidence of overall efficacy"
+  },
+  "crop": {
+    "xyxy_normalized": [0.25, 0.25, 0.75, 0.75],
+    "pixel_conversion": "floor each normalized coordinate times full image width/height; half-open [x0,x1),[y0,y1); record actual coordinates in selection.json",
+    "region": "fixed central half in both axes; identical crop for hazy,reference,every method and error map; no per-model or outcome-driven crop"
+  },
+  "rgb_display": "RGB in [0,1] using shared inference output clip; no gamma, brightness, contrast, sharpening, denoising or extra enhancement; saved PNG uses existing round255 quantization; source-resolution PNG and float32 NPY retained",
+  "error_map": {
+    "value": "mean over RGB channels of absolute prediction-minus-reference, before PNG quantization",
+    "unit": "normalized RGB absolute error",
+    "vmin": 0.0,
+    "vmax": 1.0,
+    "colormap": "viridis",
+    "scale": "same fixed color scale for every method and every selected image"
+  },
+  "rendering": {
+    "nominal_width_inches": 6.5,
+    "minimum_font_points": 9,
+    "png_dpi": 300,
+    "formats": ["svg", "pdf", "png"],
+    "paper_use": "place at nominal width; shrinking below6.5in also shrinks fonts and requires a new layout/review"
+  }
+}

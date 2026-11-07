@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "status": "training_budget_frozen",
+  "freeze_id": "dehazelab-training-budget-20261012-v1",
+  "frozen_at": "2026-10-12T09:15:38.268314+00:00",
+  "approval_basis": "Root explicitly authorized fixed common budget after real ITS CUDA pilot and complete full-data Full preflight; no SOTS model scores consulted.",
+  "manifest_sha256": "f9bd6dca4ea34a8d80ac07fa7da62b2cd065a5fd9444f03ca43ee42434a23d71",
+  "data_validation_report": "/home/x1/文档/ChatGPT/DehazeLab/reports/data_validation.json",
+  "data_validation_report_sha256": "863ffff19ea35712221d8d802827e09729d1b2aad85be96e738ac51b8a751214",
+  "provenance_status": "vetted_mirror_verified",
+  "architectures": [
+    "aod_original",
+    "b0",
+    "full",
+    "without_m",
+    "without_c",
+    "without_s",
+    "dilation111"
+  ],
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "common_training": {
+    "epochs": 80,
+    "batch_size": 4,
+    "patch_size": 256,
+    "lr": 0.0001,
+    "device": "cuda",
+    "num_workers": 4,
+    "amp": true,
+    "accumulation_steps": 1,
+    "validation_every": 5,
+    "lr_schedule": "cosine",
+    "validation_ssim": true,
+    "drop_last": true
+  },
+  "validation_epochs": [
+    1,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50,
+    55,
+    60,
+    65,
+    70,
+    75,
+    80
+  ],
+  "checkpoint_selection": "maximum ITS validation mean per-image PSNR among declared validation epochs; SSIM also measured",
+  "early_stopping": false,
+  "budget_interpretation": "80 epochs is a fixed fair resource budget, not a convergence proof from one preflight epoch.",
+  "batch_handling": {
+    "training_pairs_available": 12590,
+    "drop_last": true,
+    "pairs_per_epoch": 12588,
+    "shuffled_pairs_dropped_per_epoch": 2,
+    "optimizer_step_attempts_per_epoch": 3147,
+    "optimizer_step_attempts_per_run": 251760,
+    "actual_updates": "attempts minus logged AMP overflow skips"
+  },
+  "initialization": "Every architecture and seed independently initialized; full-data preflight weights are not reused or registered.",
+  "loss_output": "Original AOD author graph includes final ReLU (lower truncation); new K backbones use untruncated J in MSE. Evaluation clips all outputs to [0,1].",
+  "evidence": {
+    "real_pilot": "reports/verification/real_training_pilot.json",
+    "full_preflight_run": "full-s42-20261012T084639-1e4f930a",
+    "full_preflight_log": "reports/verification/full_data_preflight.log",
+    "full_preflight_log_sha256": "37848d743a05b44f032a47b21c4b83a34a641484fa942b0902cf2d859b89c61b",
+    "full_preflight_training_kind": "smoke_only",
+    "train_epoch_seconds": 161.07817736594006,
+    "validation_1400_seconds": 159.19011223793495,
+    "preflight_train_pairs": 12590,
+    "preflight_actual_updates": 3147,
+    "preflight_amp_skips": 1
+  },
+  "projection": {
+    "basis": "Linear Full preflight wall time only; other architectures/IO/GPU coexistence may differ.",
+    "validation_passes": 17,
+    "full_equivalent_hours_per_run": 4.331246138144472,
+    "full_equivalent_hours_all21": 90.95616890103392
+  },
+  "final_test_status": "blocked until all seven architectures × three seeds are completed and exact checkpoints plus metric/preprocessing/DCP protocols are frozen in a separate final-test record."
+}

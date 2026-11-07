@@ -1,0 +1,19 @@
+flowchart LR
+    I[RGB I B×3×H×W] --> E1[E1 16 H×W]
+    E1 --> E2[E2 32 ceil H/2 × ceil W/2]
+    E2 --> E3[E3 64 ceil H/4 × ceil W/4]
+    E3 --> M[M three dilation branches 1 2 4]
+    M --> C[C average/max pool shared MLP]
+    C --> S[S channel pool 7×7 convolution]
+    S --> U2[bilinear to exact E2 size]
+    E2 --> CAT2[concatenate]
+    U2 --> CAT2
+    CAT2 --> D2[D2 32 channels]
+    D2 --> U1[bilinear to exact E1 size]
+    E1 --> CAT1[concatenate]
+    U1 --> CAT1
+    CAT1 --> D1[D1 16 channels]
+    D1 --> K[3×3 K head Softplus]
+    K --> R[Jhat = K I - K + 1]
+    I --> R
+    R --> J[raw restored RGB]

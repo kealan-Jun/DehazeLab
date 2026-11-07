@@ -1,0 +1,87 @@
+{
+  "Fattal2008": {
+    "display": "FATTAL R. Single image dehazing[C]//ACM SIGGRAPH 2008 Papers. New York: ACM, 2008: 72:1-72:9.",
+    "source_url": "https://doi.org/10.1145/1399504.1360671",
+    "verified_on": "2026-10-21"
+  },
+  "Tan2008": {
+    "display": "TAN R T. Visibility in bad weather from a single image[C]//2008 IEEE Conference on Computer Vision and Pattern Recognition. IEEE, 2008: 1-8.",
+    "source_url": "https://iacl.ece.jhu.edu/proceedings/cvpr2008/papers/303.pdf",
+    "verified_on": "2026-10-21"
+  },
+  "He2009": {
+    "display": "HE K, SUN J, TANG X. Single image haze removal using dark channel prior[C]//2009 IEEE Conference on Computer Vision and Pattern Recognition. IEEE, 2009: 1956-1963.",
+    "source_url": "https://people.csail.mit.edu/kaiming/publications/cvpr09.pdf",
+    "verified_on": "2026-10-21"
+  },
+  "He2010": {
+    "display": "HE K, SUN J, TANG X. Guided image filtering[C]//Computer Vision - ECCV 2010. Berlin: Springer, 2010: 1-14.",
+    "source_url": "https://people.csail.mit.edu/kaiming/publications/eccv10guidedfilter.pdf",
+    "verified_on": "2026-10-21"
+  },
+  "Cai2016": {
+    "display": "CAI B, XU X, JIA K, et al. DehazeNet: an end-to-end system for single image haze removal[J]. IEEE Transactions on Image Processing, 2016, 25(11): 5187-5198.",
+    "source_url": "https://caibolun.github.io/papers/DehazeNet.pdf",
+    "verified_on": "2026-10-21"
+  },
+  "Ren2016": {
+    "display": "REN W, LIU S, ZHANG H, et al. Single image dehazing via multi-scale convolutional neural networks[C]//Computer Vision - ECCV 2016. Cham: Springer, 2016: 154-169.",
+    "source_url": "https://faculty.ucmerced.edu/mhyang/papers/eccv16_dehazing.pdf",
+    "verified_on": "2026-10-21"
+  },
+  "Li2017": {
+    "display": "LI B, PENG X, WANG Z, et al. AOD-Net: all-in-one dehazing network[C]//2017 IEEE International Conference on Computer Vision. IEEE, 2017: 4770-4778.",
+    "source_url": "https://openaccess.thecvf.com/content_iccv_2017/html/Li_AOD-Net_All-In-One_Dehazing_ICCV_2017_paper.html",
+    "verified_on": "2026-10-21"
+  },
+  "Zhang2018": {
+    "display": "ZHANG H, PATEL V M. Densely connected pyramid dehazing network[C]//2018 IEEE Conference on Computer Vision and Pattern Recognition. IEEE, 2018: 3194-3203.",
+    "source_url": "https://openaccess.thecvf.com/content_cvpr_2018/html/Zhang_Densely_Connected_Pyramid_CVPR_2018_paper.html",
+    "verified_on": "2026-10-21"
+  },
+  "Yu2016": {
+    "display": "YU F, KOLTUN V. Multi-scale context aggregation by dilated convolutions[PP/OL]. arXiv:1511.07122, (2015-11-23)[2026-10-21]. https://arxiv.org/abs/1511.07122.",
+    "source_url": "https://arxiv.org/abs/1511.07122",
+    "verified_on": "2026-10-21"
+  },
+  "Hu2018": {
+    "display": "HU J, SHEN L, SUN G. Squeeze-and-excitation networks[C]//2018 IEEE Conference on Computer Vision and Pattern Recognition. IEEE, 2018: 7132-7141.",
+    "source_url": "https://openaccess.thecvf.com/content_cvpr_2018/html/Hu_Squeeze-and-Excitation_Networks_CVPR_2018_paper.html",
+    "verified_on": "2026-10-21"
+  },
+  "Woo2018": {
+    "display": "WOO S, PARK J, LEE J Y, et al. CBAM: convolutional block attention module[C]//Computer Vision - ECCV 2018. Cham: Springer, 2018: 3-19.",
+    "source_url": "https://arxiv.org/abs/1807.06521",
+    "verified_on": "2026-10-21"
+  },
+  "Qin2020": {
+    "display": "QIN X, WANG Z, BAI Y, et al. FFA-Net: feature fusion attention network for single image dehazing[C]//Proceedings of the AAAI Conference on Artificial Intelligence. AAAI Press, 2020, 34(7): 11908-11915.",
+    "source_url": "https://ojs.aaai.org/index.php/AAAI/article/view/6865",
+    "verified_on": "2026-10-21"
+  },
+  "Song2023": {
+    "display": "SONG Y, HE Z, QIAN H, et al. Vision transformers for single image dehazing[J]. IEEE Transactions on Image Processing, 2023, 32: 1927-1941.",
+    "source_url": "https://arxiv.org/abs/2204.03883",
+    "verified_on": "2026-10-21"
+  },
+  "Chen2024": {
+    "display": "CHEN Z, HE Z, LU Z M. DEA-Net: single image dehazing based on detail-enhanced convolution and content-guided attention[J]. IEEE Transactions on Image Processing, 2024, 33: 1002-1015.",
+    "source_url": "https://doi.org/10.1109/TIP.2024.3354108",
+    "verified_on": "2026-10-21"
+  },
+  "Li2019": {
+    "display": "LI B, REN W, FU D, et al. Benchmarking single-image dehazing and beyond[J]. IEEE Transactions on Image Processing, 2019, 28(1): 492-505.",
+    "source_url": "https://arxiv.org/abs/1712.04143",
+    "verified_on": "2026-10-21"
+  },
+  "Wang2004": {
+    "display": "WANG Z, BOVIK A C, SHEIKH H R, et al. Image quality assessment: from error visibility to structural similarity[J]. IEEE Transactions on Image Processing, 2004, 13(4): 600-612.",
+    "source_url": "https://ece.uwaterloo.ca/~z70wang/publications/ssim.html",
+    "verified_on": "2026-10-21"
+  },
+  "Kingma2015": {
+    "display": "KINGMA D P, BA J. Adam: a method for stochastic optimization[PP/OL]. arXiv:1412.6980, (2014-12-22)[2026-10-21]. https://arxiv.org/abs/1412.6980.",
+    "source_url": "https://arxiv.org/abs/1412.6980",
+    "verified_on": "2026-10-21"
+  }
+}

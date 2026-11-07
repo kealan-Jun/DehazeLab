@@ -1,0 +1,27 @@
+{
+  "core": [
+    "configs/aod_original.yaml",
+    "configs/b0.yaml",
+    "configs/full.yaml",
+    "configs/without_m.yaml",
+    "configs/without_c.yaml",
+    "configs/without_s.yaml"
+  ],
+  "strengthened": [
+    "configs/dilation111.yaml"
+  ],
+  "repeat_seeds": [
+    42,
+    123,
+    2026
+  ],
+  "formal": [
+    "configs/aod_original.yaml",
+    "configs/b0.yaml",
+    "configs/full.yaml",
+    "configs/without_m.yaml",
+    "configs/without_c.yaml",
+    "configs/without_s.yaml",
+    "configs/dilation111.yaml"
+  ]
+}

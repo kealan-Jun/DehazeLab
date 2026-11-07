@@ -1,0 +1,11 @@
+{
+  "nas_root": "/mnt/realityloop-backup-data/LocalSSDOffload/x1/DehazeLab",
+  "local_root": "/srv/sentinel-data/LocalWorkspaces/DehazeLab",
+  "cache_limit_gib": 40,
+  "minimum_free_gib": {
+    "system": 50,
+    "local_data": 80
+  },
+  "split_seed": 42,
+  "validation_fraction": 0.1
+}

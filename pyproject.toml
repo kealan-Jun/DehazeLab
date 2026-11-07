@@ -1,0 +1,50 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "dehaze-graduation"
+version = "0.1.0"
+description = "Reproducible AOD dehazing research and local application"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+  "torch==2.8.0", "numpy>=1.26,<3", "Pillow>=11,<13",
+  "opencv-python-headless>=4.10,<5", "scikit-image>=0.24,<1",
+  "PyYAML>=6,<7", "fastapi>=0.115,<1", "uvicorn>=0.30,<1",
+  "python-multipart>=0.0.20,<1", "httpx>=0.28,<1", "requests>=2.32,<3",
+  "matplotlib>=3.9,<4", "psutil>=6,<8",
+]
+
+[dependency-groups]
+dev = ["pytest>=8,<10", "ruff>=0.11,<1", "mypy>=1.15,<2", "types-PyYAML", "types-requests"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/dehaze"]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu128" }
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E501"]
+
+[tool.mypy]
+python_version = "3.10"
+check_untyped_defs = true
+warn_unused_ignores = true
+
+[[tool.mypy.overrides]]
+module = ["cv2.*", "skimage.*", "matplotlib.*"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,9 @@
+[
+  "[Li2017] Li B, Peng X, Wang Z, Xu J, Feng D. An All-in-One Network for Dehazing and Beyond. arXiv:1707.06543, 2017. https://arxiv.org/abs/1707.06543.",
+  "[He2009] He K, Sun J, Tang X. Single Image Haze Removal Using Dark Channel Prior. CVPR, 2009. https://people.csail.mit.edu/kaiming/publications/cvpr09.pdf.",
+  "[He2010] He K, Sun J, Tang X. Guided Image Filtering. ECCV, 2010. https://people.csail.mit.edu/kaiming/publications/eccv10guidedfilter.pdf.",
+  "[Woo2018] Woo S, Park J, Lee J Y, Kweon I S. CBAM: Convolutional Block Attention Module. ECCV, 2018. https://arxiv.org/abs/1807.06521.",
+  "[Li2019] Li B, Ren W, Fu D, Tao D, Feng D, Zeng W, Wang Z. Benchmarking Single Image Dehazing and Beyond. IEEE Transactions on Image Processing, 2019. https://arxiv.org/abs/1712.04143.",
+  "[Qin2020] Qin X, Wang Z, Bai Y, Xie X, Jia H. FFA-Net: Feature Fusion Attention Network for Single Image Dehazing. AAAI, 2020. https://arxiv.org/abs/1911.07559.",
+  "[Song2023] Song Y, He Z, Qian H, Du X. Vision Transformers for Single Image Dehazing. IEEE Transactions on Image Processing, 2023. DOI:10.1109/TIP.2023.3256763. https://arxiv.org/abs/2204.03883."
+]

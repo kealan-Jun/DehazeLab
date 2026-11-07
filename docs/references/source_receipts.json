@@ -1,0 +1,72 @@
+[
+  {
+    "id": "aod2017",
+    "url": "https://arxiv.org/pdf/1707.06543",
+    "downloaded_utc": "2026-10-12T07:52:55.841604+00:00",
+    "path": "/mnt/realityloop-backup-data/LocalSSDOffload/x1/DehazeLab/raw/references/aod2017.pdf",
+    "sha256": "7d13901704f55576d15c6ed7365658379a53402f5edd9e99ecd1ff579281782f",
+    "bytes": 7215000,
+    "status": "downloaded",
+    "pages": 12
+  },
+  {
+    "id": "cbam2018",
+    "url": "https://arxiv.org/pdf/1807.06521",
+    "downloaded_utc": "2026-10-12T07:52:55.846396+00:00",
+    "path": "/mnt/realityloop-backup-data/LocalSSDOffload/x1/DehazeLab/raw/references/cbam2018.pdf",
+    "sha256": "8fd75f994928659f6f89d50ba45589627459d588f09f27e0d7b18b9925984060",
+    "bytes": 1942345,
+    "status": "downloaded",
+    "pages": 17
+  },
+  {
+    "id": "reside2019",
+    "url": "https://arxiv.org/pdf/1712.04143",
+    "downloaded_utc": "2026-10-12T07:52:55.848693+00:00",
+    "path": "/mnt/realityloop-backup-data/LocalSSDOffload/x1/DehazeLab/raw/references/reside2019.pdf",
+    "sha256": "b0d7d81585880de40587138cf484bc5866949c8d42d80cd82b717f86b1c2fb8f",
+    "bytes": 6220166,
+    "status": "downloaded",
+    "pages": 13
+  },
+  {
+    "id": "ffa2020",
+    "url": "https://arxiv.org/pdf/1911.07559",
+    "downloaded_utc": "2026-10-12T07:52:55.851019+00:00",
+    "path": "/mnt/realityloop-backup-data/LocalSSDOffload/x1/DehazeLab/raw/references/ffa2020.pdf",
+    "sha256": "39326da30e4e7151e934d0e5295d3695770cfff503c7a527fe02539f7a31a262",
+    "bytes": 8131795,
+    "status": "downloaded",
+    "pages": 8
+  },
+  {
+    "id": "dehazeformer2023",
+    "url": "https://arxiv.org/pdf/2204.03883",
+    "downloaded_utc": "2026-10-12T07:53:01.300380+00:00",
+    "path": "/mnt/realityloop-backup-data/LocalSSDOffload/x1/DehazeLab/raw/references/dehazeformer2023.pdf",
+    "sha256": "351affc292ee945628412e4fb9910ecec433a1cdca37f86bbabb92c9f9582ca2",
+    "bytes": 11281445,
+    "status": "downloaded",
+    "pages": 13
+  },
+  {
+    "id": "dcp2009",
+    "url": "https://people.csail.mit.edu/kaiming/publications/cvpr09.pdf",
+    "downloaded_utc": "2026-10-12T07:53:02.464725+00:00",
+    "path": "/mnt/realityloop-backup-data/LocalSSDOffload/x1/DehazeLab/raw/references/dcp2009.pdf",
+    "sha256": "7dbd992b7fee7d324f40e4e2be0bcd2c4a01b6fb6c3e68572d717a0219b36c2f",
+    "bytes": 4389504,
+    "status": "downloaded",
+    "pages": 8
+  },
+  {
+    "id": "guided2010",
+    "url": "https://people.csail.mit.edu/kaiming/publications/eccv10guidedfilter.pdf",
+    "downloaded_utc": "2026-10-12T07:53:05.271601+00:00",
+    "path": "/mnt/realityloop-backup-data/LocalSSDOffload/x1/DehazeLab/raw/references/guided2010.pdf",
+    "sha256": "5c9ebce2a7b695dec6c1c75ba67f3bba40283c5538aafdd0eeb81a9184a15f48",
+    "bytes": 3370361,
+    "status": "downloaded",
+    "pages": 14
+  }
+]

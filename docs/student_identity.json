@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "school": "吉林外国语大学",
+  "college": "人工智能",
+  "major": "人工智能",
+  "class": "2302",
+  "name": "吕佳悦",
+  "student_id": "2023000822",
+  "advisors": [
+    {
+      "name": "姚成",
+      "title": "副教授"
+    },
+    {
+      "name": "高龙",
+      "organization": "科大讯飞股份有限公司"
+    }
+  ],
+  "source_document": "reports/source_materials/original_opening_report.docx",
+  "source_sha256": "adbbd709ff0060dd6ed528991dbbe9ccddae841dc1a95648615044b4393e25db",
+  "school_source": "User explicit reply on2026-10-15: 吉林外国语大学",
+  "school_in_document": false,
+  "source_locator": "word/document.xml first table rows0-3",
+  "recorded_at": "2026-10-15T07:43:55.226805+00:00"
+}

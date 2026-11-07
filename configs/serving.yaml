@@ -1,0 +1,17 @@
+# Local CPU service can operate while the project GPU trains. Single API process only.
+host: 127.0.0.1
+port: 8000
+storage_root: /srv/sentinel-data/LocalWorkspaces/DehazeLab/storage
+registry_path: reports/model_registry.json
+reports_root: reports
+frontend_dist: frontend/dist
+device: cpu
+queue_limit: 32
+max_batch_files: 16
+max_models_per_request: 4
+max_file_bytes: 12582912
+max_pixels: 24000000
+retention_days: 7
+timeout_seconds: 300
+retry_limit: 2
+min_free_bytes: 85899345920

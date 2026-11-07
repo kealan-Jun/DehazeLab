@@ -1,0 +1,35 @@
+{
+  "data": {
+    "manifest": "data/manifests/manifest.jsonl",
+    "validation_report": "reports/data_validation.json"
+  },
+  "training": {
+    "epochs": 1,
+    "batch_size": 4,
+    "patch_size": 256,
+    "lr": 0.0001,
+    "seed": 42,
+    "device": "cuda",
+    "num_workers": 4,
+    "amp": true,
+    "accumulation_steps": 1,
+    "validation_every": 1,
+    "lr_schedule": "cosine",
+    "validation_ssim": true
+  },
+  "paths": {
+    "run_root": "/srv/sentinel-data/LocalWorkspaces/DehazeLab/runs",
+    "registry": "reports/model_registry.json",
+    "gpu_lock": "/srv/sentinel-data/LocalWorkspaces/DehazeLab/gpu.lock"
+  },
+  "protocol": {
+    "formal": false,
+    "validation_selection": "mean_per_image_psnr",
+    "freeze_id": null,
+    "stage": "full_data_runtime_preflight_not_formal",
+    "purpose": "measure complete ITS epoch and full validation IO before fixed formal budget"
+  },
+  "model": {
+    "name": "full"
+  }
+}

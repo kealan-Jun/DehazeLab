@@ -1,0 +1,39 @@
+{
+  "data": {
+    "manifest": "/home/x1/文档/ChatGPT/DehazeLab/data/manifests/manifest.jsonl",
+    "validation_report": "/home/x1/文档/ChatGPT/DehazeLab/reports/data_validation.json",
+    "manifest_sha256": "f9bd6dca4ea34a8d80ac07fa7da62b2cd065a5fd9444f03ca43ee42434a23d71"
+  },
+  "training": {
+    "epochs": 80,
+    "batch_size": 4,
+    "patch_size": 256,
+    "lr": 0.0001,
+    "device": "cuda",
+    "num_workers": 4,
+    "amp": true,
+    "accumulation_steps": 1,
+    "validation_every": 5,
+    "lr_schedule": "cosine",
+    "validation_ssim": true,
+    "drop_last": true,
+    "seed": 42
+  },
+  "paths": {
+    "run_root": "/srv/sentinel-data/LocalWorkspaces/DehazeLab/runs",
+    "registry": "/home/x1/文档/ChatGPT/DehazeLab/reports/model_registry.json",
+    "gpu_lock": "/srv/sentinel-data/LocalWorkspaces/DehazeLab/gpu.lock"
+  },
+  "protocol": {
+    "formal": true,
+    "budget_approved": true,
+    "validation_selection": "mean_per_image_psnr",
+    "freeze_id": "dehazelab-training-budget-20261012-v1",
+    "budget_record": "/home/x1/文档/ChatGPT/DehazeLab/docs/experiments/training_budget_freeze.json",
+    "budget_record_sha256": "80d9d16191a01e80176da38f21128636a9d8d32cb31237bf3195546752da4621",
+    "stage": "formal_fixed_common_budget"
+  },
+  "model": {
+    "name": "without_m"
+  }
+}

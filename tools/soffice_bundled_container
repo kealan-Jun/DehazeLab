@@ -1,0 +1,61 @@
+#!/usr/bin/env python3
+"""Run the exact bundled LibreOffice with a compatible existing container libc.
+
+No downloads, container installs, managed-runtime edits or desktop office calls.
+Only this project's workspace is writable; dependencies and fonts are read-only.
+"""
+
+import os
+import subprocess
+import sys
+from pathlib import Path
+from urllib.parse import unquote
+
+root = Path(__file__).resolve().parents[1]
+runtime = Path("/home/x1/.cache/codex-runtimes/codex-primary-runtime/dependencies")
+command = [
+    "sudo",
+    "-n",
+    "docker",
+    "run",
+    "--rm",
+    "--network",
+    "none",
+    "--read-only",
+    "--tmpfs",
+    "/tmp:rw,size=512m",
+    "--user",
+    f"{os.getuid()}:{os.getgid()}",
+    "-e",
+    "HOME=/tmp",
+    "-e",
+    "SAL_USE_VCLPLUGIN=gen",
+    "-v",
+    f"{root}:{root}:rw",
+    "-v",
+    f"{runtime}:{runtime}:ro",
+    "-v",
+    "/usr/share/fonts:/usr/share/fonts:ro",
+    "-v",
+    "/home/x1/.local/share/fonts:/home/x1/.local/share/fonts:ro",
+    "--entrypoint",
+    str(runtime / "bin/override/soffice"),
+    "agentdesk-agent-v2-c2fb605a:latest",
+    *[unquote(a) if a.startswith("-env:UserInstallation=file:") else a for a in sys.argv[1:]],
+]
+font_config = os.environ.get("DEHAZELAB_RENDER_FONTCONFIG")
+if font_config:
+    config_path = Path(font_config).resolve()
+    font_root = Path(
+        "/srv/sentinel-data/LocalWorkspaces/DehazeLab/cache/school_submission_20261021/document_fonts"
+    )
+    if not config_path.is_relative_to(root) or not config_path.is_file() or not font_root.is_dir():
+        raise RuntimeError("Document-scoped font configuration unavailable")
+    position = command.index("--entrypoint")
+    command[position:position] = [
+        "-v",
+        f"{font_root}:{font_root}:ro",
+        "-e",
+        f"FONTCONFIG_FILE={config_path}",
+    ]
+raise SystemExit(subprocess.call(command))
