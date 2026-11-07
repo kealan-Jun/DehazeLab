@@ -13,3 +13,7 @@ All formal experiments use verified real ITS; SOTS is final test only. Synthetic
 User preference confirmed 2026-10-12: leave school, college/major, name, student ID and advisor fields as “待填写” for now. Continue experiments and material preparation; do not request these identity fields again unless the user changes this preference.
 
 User update confirmed2026-10-15: populate identity from docs/student_identity.json, based on the newly supplied original opening report and user-confirmed school 吉林外国语大学. This supersedes the earlier 暂不填写 preference for these fields. Preserve the original report bytes; do not invent signatures, approval dates or unprovided credentials.
+
+## GitHub repository scope — user confirmed 2026-11-07
+
+This project is synchronized only to the private personal repository `https://github.com/kealan-Jun/DehazeLab.git`. Do not create, recreate or push a company repository for this project. Preserve this boundary when configuring another computer.
